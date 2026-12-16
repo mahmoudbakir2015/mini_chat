@@ -1,16 +1,19 @@
-# mini_chat
+# 💬 Mini Chat
 
-A new Flutter project.
+**Account screens** · **Shared widgets** · **Feature folders**
 
-## Getting Started
+Start at the sign-up screens and see how the shared widgets fit together. Mini Chat is an in-progress Flutter project with account screens in the source.
 
-This project is a starting point for a Flutter application.
+## Start with the account screens
 
-A few resources to get you started if this is your first Flutter project:
+- Feature-first structure with an auth flow (register and sign-up screens)
+- Shared core: theme, colors, constants, endpoints and reusable widgets
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🛠️ Try it locally
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+From the project root, try the commands below. Startup has not been tested for this README.
+
+```bash
+flutter pub get
+flutter run
+```
